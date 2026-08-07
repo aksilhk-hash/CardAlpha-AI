@@ -1,0 +1,67 @@
+:root {
+  /* Brand */
+  --alpha-cyan-300: #67e8f9;
+  --alpha-cyan-400: #22d3ee;
+  --alpha-cyan-500: #06b6d4;
+
+  --alpha-violet-300: #c4b5fd;
+  --alpha-violet-400: #a78bfa;
+  --alpha-violet-500: #8b5cf6;
+
+  --alpha-gold-300: #fde68a;
+  --alpha-gold-400: #facc15;
+
+  /* Backgrounds */
+  --alpha-bg: #07090f;
+  --alpha-bg-soft: #0a0d15;
+
+  --alpha-surface-1: #0f131d;
+  --alpha-surface-2: #151a26;
+  --alpha-surface-3: #1c2230;
+
+  /* Borders */
+  --alpha-border-subtle: rgba(255, 255, 255, 0.07);
+  --alpha-border-default: rgba(255, 255, 255, 0.11);
+  --alpha-border-strong: rgba(255, 255, 255, 0.18);
+
+  /* Text */
+  --alpha-text-primary: #f7f8fb;
+  --alpha-text-secondary: #a8afbf;
+  --alpha-text-muted: #6f788c;
+  --alpha-text-disabled: #4c5362;
+
+  /* States */
+  --alpha-success: #34d399;
+  --alpha-warning: #fbbf24;
+  --alpha-danger: #fb7185;
+  --alpha-info: #38bdf8;
+
+  /* Radius */
+  --alpha-radius-sm: 8px;
+  --alpha-radius-md: 12px;
+  --alpha-radius-lg: 18px;
+  --alpha-radius-xl: 24px;
+  --alpha-radius-full: 9999px;
+
+  /* Spacing */
+  --alpha-space-1: 4px;
+  --alpha-space-2: 8px;
+  --alpha-space-3: 12px;
+  --alpha-space-4: 16px;
+  --alpha-space-5: 20px;
+  --alpha-space-6: 24px;
+  --alpha-space-8: 32px;
+  --alpha-space-10: 40px;
+  --alpha-space-12: 48px;
+  --alpha-space-16: 64px;
+
+  /* Shadows */
+  --alpha-shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.18);
+  --alpha-shadow-md: 0 12px 32px rgba(0, 0, 0, 0.28);
+  --alpha-shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.38);
+
+  /* Motion */
+  --alpha-transition-fast: 140ms ease;
+  --alpha-transition-normal: 220ms ease;
+  --alpha-transition-slow: 360ms ease;
+}
